@@ -1,0 +1,150 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kleitist\\source\\repos\\Dashboard\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4566E71-1E62-2409-5DAA-E2EA6D3710DC}|Dashboard\\Dashboard.csproj|c:\\users\\kleitist\\source\\repos\\dashboard\\dashboard\\components\\pages\\newsletter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4566E71-1E62-2409-5DAA-E2EA6D3710DC}|Dashboard\\Dashboard.csproj|solutionrelative:dashboard\\components\\pages\\newsletter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4566E71-1E62-2409-5DAA-E2EA6D3710DC}|Dashboard\\Dashboard.csproj|c:\\users\\kleitist\\source\\repos\\dashboard\\dashboard\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4566E71-1E62-2409-5DAA-E2EA6D3710DC}|Dashboard\\Dashboard.csproj|solutionrelative:dashboard\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4566E71-1E62-2409-5DAA-E2EA6D3710DC}|Dashboard\\Dashboard.csproj|c:\\users\\kleitist\\source\\repos\\dashboard\\dashboard\\components\\layout\\navmenu.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E4566E71-1E62-2409-5DAA-E2EA6D3710DC}|Dashboard\\Dashboard.csproj|solutionrelative:dashboard\\components\\layout\\navmenu.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4566E71-1E62-2409-5DAA-E2EA6D3710DC}|Dashboard\\Dashboard.csproj|c:\\users\\kleitist\\source\\repos\\dashboard\\dashboard\\components\\pages\\dashboardpage.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4566E71-1E62-2409-5DAA-E2EA6D3710DC}|Dashboard\\Dashboard.csproj|solutionrelative:dashboard\\components\\pages\\dashboardpage.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4566E71-1E62-2409-5DAA-E2EA6D3710DC}|Dashboard\\Dashboard.csproj|c:\\users\\kleitist\\source\\repos\\dashboard\\dashboard\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4566E71-1E62-2409-5DAA-E2EA6D3710DC}|Dashboard\\Dashboard.csproj|solutionrelative:dashboard\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4566E71-1E62-2409-5DAA-E2EA6D3710DC}|Dashboard\\Dashboard.csproj|c:\\users\\kleitist\\source\\repos\\dashboard\\dashboard\\components\\layout\\mainlayout.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E4566E71-1E62-2409-5DAA-E2EA6D3710DC}|Dashboard\\Dashboard.csproj|solutionrelative:dashboard\\components\\layout\\mainlayout.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4566E71-1E62-2409-5DAA-E2EA6D3710DC}|Dashboard\\Dashboard.csproj|c:\\users\\kleitist\\source\\repos\\dashboard\\dashboard\\components\\pages\\home.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E4566E71-1E62-2409-5DAA-E2EA6D3710DC}|Dashboard\\Dashboard.csproj|solutionrelative:dashboard\\components\\pages\\home.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Newsletter.razor",
+              "DocumentMoniker": "C:\\Users\\kleitist\\source\\repos\\Dashboard\\Dashboard\\Components\\Pages\\Newsletter.razor",
+              "RelativeDocumentMoniker": "Dashboard\\Components\\Pages\\Newsletter.razor",
+              "ToolTip": "C:\\Users\\kleitist\\source\\repos\\Dashboard\\Dashboard\\Components\\Pages\\Newsletter.razor",
+              "RelativeToolTip": "Dashboard\\Components\\Pages\\Newsletter.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T09:39:25.659Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NavMenu.razor.css",
+              "DocumentMoniker": "C:\\Users\\kleitist\\source\\repos\\Dashboard\\Dashboard\\Components\\Layout\\NavMenu.razor.css",
+              "RelativeDocumentMoniker": "Dashboard\\Components\\Layout\\NavMenu.razor.css",
+              "ToolTip": "C:\\Users\\kleitist\\source\\repos\\Dashboard\\Dashboard\\Components\\Layout\\NavMenu.razor.css",
+              "RelativeToolTip": "Dashboard\\Components\\Layout\\NavMenu.razor.css",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACwAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-11-17T08:23:38.783Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DashboardPage.razor",
+              "DocumentMoniker": "C:\\Users\\kleitist\\source\\repos\\Dashboard\\Dashboard\\Components\\Pages\\DashboardPage.razor",
+              "RelativeDocumentMoniker": "Dashboard\\Components\\Pages\\DashboardPage.razor",
+              "ToolTip": "C:\\Users\\kleitist\\source\\repos\\Dashboard\\Dashboard\\Components\\Pages\\DashboardPage.razor",
+              "RelativeToolTip": "Dashboard\\Components\\Pages\\DashboardPage.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T08:07:49.942Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Home.razor.css",
+              "DocumentMoniker": "C:\\Users\\kleitist\\source\\repos\\Dashboard\\Dashboard\\Components\\Pages\\Home.razor.css",
+              "RelativeDocumentMoniker": "Dashboard\\Components\\Pages\\Home.razor.css",
+              "ToolTip": "C:\\Users\\kleitist\\source\\repos\\Dashboard\\Dashboard\\Components\\Pages\\Home.razor.css",
+              "RelativeToolTip": "Dashboard\\Components\\Pages\\Home.razor.css",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-11-16T16:44:27.504Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\kleitist\\source\\repos\\Dashboard\\Dashboard\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Dashboard\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\kleitist\\source\\repos\\Dashboard\\Dashboard\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "Dashboard\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAcwBgAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-16T16:27:17.727Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\kleitist\\source\\repos\\Dashboard\\Dashboard\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "Dashboard\\Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\kleitist\\source\\repos\\Dashboard\\Dashboard\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "Dashboard\\Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-16T16:08:56.421Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainLayout.razor.css",
+              "DocumentMoniker": "C:\\Users\\kleitist\\source\\repos\\Dashboard\\Dashboard\\Components\\Layout\\MainLayout.razor.css",
+              "RelativeDocumentMoniker": "Dashboard\\Components\\Layout\\MainLayout.razor.css",
+              "ToolTip": "C:\\Users\\kleitist\\source\\repos\\Dashboard\\Dashboard\\Components\\Layout\\MainLayout.razor.css",
+              "RelativeToolTip": "Dashboard\\Components\\Layout\\MainLayout.razor.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-11-16T16:10:08.476Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
