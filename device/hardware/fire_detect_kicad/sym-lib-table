@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "fire_detect") (type "KiCad") (uri "${KIPRJMOD}/fire_detect.kicad_sym") (options "") (descr "Module symbols for the wildfire node"))
+)
